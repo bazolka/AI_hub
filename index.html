@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>AI központ</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2103/2103633.png">
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0f1113; color: white; text-align: center; padding: 20px; margin: 0; }
+        h1 { color: #ffffff; margin-bottom: 30px; font-size: 2.2em; font-weight: 300; letter-spacing: 1px; text-transform: uppercase; }
+        .container { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; max-width: 1100px; margin: 0 auto; padding: 10px; }
+        .card { background: #1c1e21; padding: 18px; border-radius: 18px; border: 1px solid #2d2f34; transition: all 0.2s ease; text-decoration: none; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 120px; }
+        .card:active { transform: scale(0.95); background: #2d2f34; }
+        @media (min-width: 768px) {
+            .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.5); border-color: rgba(255,255,255,0.4); }
+            .container { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; }
+            h1 { font-size: 3em; }
+        }
+        .icon { font-size: 42px; margin-bottom: 10px; }
+        strong { font-size: 1.1em; margin-bottom: 5px; }
+        small { color: rgba(255,255,255,0.5); font-size: 0.75em; text-transform: uppercase; letter-spacing: 1px; }
+        .gemini { border-bottom: 5px solid #4285F4; }
+        .claude { border-bottom: 5px solid #D97757; }
+        .chatgpt { border-bottom: 5px solid #10a37f; }
+        .copilot { border-bottom: 5px solid #00a4ef; }
+        .stitch { border-bottom: 5px solid #34A853; }
+        .notebook { border-bottom: 5px solid #FBBC04; }
+        .grok { border-bottom: 5px solid #ffffff; }
+        .perplexity { border-bottom: 5px solid #20b2aa; }
+        .n8n { border-bottom: 5px solid #ff6d5a; }
+        .make { border-bottom: 5px solid #6e3ff3; }
+        .skool { border-bottom: 4px solid #0056ff; }
+        .leonardo { border-bottom: 5px solid #d1adff; }
+    </style>
+</head>
+<body>
+    <h1>AI központ</h1>
+    <div class="container">
+        <a href="https://gemini.google.com" target="_blank" class="card gemini"><div class="icon">✨</div><strong>Gemini</strong><small>Google</small></a>
+        <a href="https://claude.ai" target="_blank" class="card claude"><div class="icon">🦙</div><strong>Claude</strong><small>Anthropic</small></a>
+        <a href="https://chatgpt.com" target="_blank" class="card chatgpt"><div class="icon">🧠</div><strong>ChatGPT</strong><small>OpenAI</small></a>
+        <a href="https://copilot.microsoft.com" target="_blank" class="card copilot"><div class="icon">🌊</div><strong>Copilot</strong><small>Microsoft</small></a>
+        <a href="https://vids.google.com" target="_blank" class="card stitch"><div class="icon">🎞️</div><strong>Stitch</strong><small>Google Dev</small></a>
+        <a href="https://notebooklm.google.com" target="_blank" class="card notebook"><div class="icon">📒</div><strong>NotebookLM</strong><small>Insights</small></a>
+        <a href="https://grok.com" target="_blank" class="card grok"><div class="icon">⬛</div><strong>Grok</strong><small>X.ai</small></a>
+        <a href="https://www.perplexity.ai" target="_blank" class="card perplexity"><div class="icon">🌐</div><strong>Perplexity</strong><small>Search</small></a>
+        <a href="https://n8n.io" target="_blank" class="card n8n"><div class="icon">🐙</div><strong>n8n</strong><small>Automation</small></a>
+        <a href="https://www.make.com" target="_blank" class="card make"><div class="icon">🟣</div><strong>Make</strong><small>Integrate</small></a>
+        <a href="https://www.skool.com" target="_blank" class="card skool"><div class="icon">🎓</div><strong>Skool</strong><small>Community</small></a>
+        <a href="https://leonardo.ai" target="_blank" class="card leonardo"><div class="icon">🎨</div><strong>Leonardo</strong><small>Images</small></a>
+    </div>
+    <footer style="margin-top: 50px; color: #444; font-size: 0.8em;">Portable & Mobile AI Hub | 2026</footer>
+</body>
+</html>
